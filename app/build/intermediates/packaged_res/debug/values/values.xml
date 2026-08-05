@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#007AFF</color>
+    <color name="black">#FF000000</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Escáner de Documentos</string>
+    <string name="camera_permission_required">Se requiere permiso de cámara para capturar documentos.</string>
+    <string name="document_saved">Documento guardado en: %1$s</string>
+    <string name="error_capturing">Error al capturar la imagen: %1$s</string>
+    <string name="processing_document">Procesando y recortando documento...</string>
+    <style name="Theme.DocumentCamera" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorSecondary">@color/accent_blue</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+</resources>

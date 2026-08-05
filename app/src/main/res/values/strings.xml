@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Escáner de Documentos</string>
+    <string name="camera_permission_required">Se requiere permiso de cámara para capturar documentos.</string>
+    <string name="processing_document">Procesando y recortando documento...</string>
+    <string name="document_saved">Documento guardado en: %1$s</string>
+    <string name="error_capturing">Error al capturar la imagen: %1$s</string>
+</resources>

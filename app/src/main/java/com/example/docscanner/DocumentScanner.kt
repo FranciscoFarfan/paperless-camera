@@ -1,0 +1,256 @@
+package com.example.docscanner
+
+import android.graphics.Bitmap
+import android.graphics.PointF
+import android.util.Log
+import org.opencv.android.Utils
+import org.opencv.core.Core
+import org.opencv.core.CvType
+import org.opencv.core.Mat
+import org.opencv.core.MatOfInt
+import org.opencv.core.MatOfPoint
+import org.opencv.core.MatOfPoint2f
+import org.opencv.core.Point
+import org.opencv.core.Size
+import org.opencv.imgproc.Imgproc
+import kotlin.math.abs
+import kotlin.math.atan2
+import kotlin.math.hypot
+import kotlin.math.max
+
+object DocumentScanner {
+
+    private const val TAG = "DocumentScanner"
+
+    /**
+     * Detects 4 document corner points from a [Bitmap] frame.
+     * Returns normalized coordinates (0.0 .. 1.0) or null if no valid document is detected.
+     */
+    fun detectDocumentCorners(bitmap: Bitmap?): Array<PointF>? {
+        if (bitmap == null || bitmap.isRecycled || bitmap.width <= 0 || bitmap.height <= 0) {
+            return null
+        }
+
+        var src: Mat? = null
+        var srcSmall: Mat? = null
+        var gray: Mat? = null
+        var blur: Mat? = null
+        var edgesCanny: Mat? = null
+        var edgesOtsu: Mat? = null
+        var combinedEdges: Mat? = null
+        var hierarchy: Mat? = null
+
+        try {
+            src = Mat()
+            Utils.bitmapToMat(bitmap, src)
+
+            val width = src.cols().toDouble()
+            val height = src.rows().toDouble()
+            if (width <= 0 || height <= 0) return null
+
+            // Downscale to ~600px for optimal speed & detail
+            val targetSize = 600.0
+            val scale = if (width > height) targetSize / width else targetSize / height
+            val smallWidth = (width * scale).toInt().coerceAtLeast(1)
+            val smallHeight = (height * scale).toInt().coerceAtLeast(1)
+
+            srcSmall = Mat()
+            Imgproc.resize(src, srcSmall, Size(smallWidth.toDouble(), smallHeight.toDouble()))
+
+            // 1. Grayscale
+            gray = Mat()
+            Imgproc.cvtColor(srcSmall, gray, Imgproc.COLOR_RGBA2GRAY)
+
+            // 2. Bilateral Filter to preserve edges while smoothing internal text/texture
+            blur = Mat()
+            Imgproc.bilateralFilter(gray, blur, 9, 75.0, 75.0)
+
+            // 3. Multi-thresholding: Canny + Otsu Thresholding
+            edgesCanny = Mat()
+            Imgproc.Canny(blur, edgesCanny, 50.0, 150.0)
+
+            edgesOtsu = Mat()
+            Imgproc.threshold(blur, edgesOtsu, 0.0, 255.0, Imgproc.THRESH_BINARY + Imgproc.THRESH_OTSU)
+            Imgproc.Canny(edgesOtsu, edgesOtsu, 50.0, 150.0)
+
+            // Combine both edge maps
+            combinedEdges = Mat()
+            Core.bitwise_or(edgesCanny, edgesOtsu, combinedEdges)
+
+            // Morphological Closing with a clean 3x3 kernel
+            val kernel = Imgproc.getStructuringElement(Imgproc.MORPH_RECT, Size(3.0, 3.0))
+            Imgproc.morphologyEx(combinedEdges, combinedEdges, Imgproc.MORPH_CLOSE, kernel)
+
+            // 4. Find Contours
+            val contours = ArrayList<MatOfPoint>()
+            hierarchy = Mat()
+            Imgproc.findContours(combinedEdges, contours, hierarchy, Imgproc.RETR_LIST, Imgproc.CHAIN_APPROX_SIMPLE)
+
+            // Sort by area descending
+            contours.sortByDescending { Imgproc.contourArea(it) }
+
+            val totalFrameArea = smallWidth * smallHeight
+            val minDocArea = totalFrameArea * 0.05 // Minimum 5% of screen area
+
+            for (contour in contours) {
+                val area = Imgproc.contourArea(contour)
+                if (area < minDocArea) continue
+
+                // Compute Convex Hull first to clean up boundary noise
+                val hullInt = MatOfInt()
+                Imgproc.convexHull(contour, hullInt)
+                val contourArray = contour.toArray()
+                val hullPoints = hullInt.toArray().map { contourArray[it] }.toTypedArray()
+
+                val hull2f = MatOfPoint2f(*hullPoints)
+                val peri = Imgproc.arcLength(hull2f, true)
+
+                // Try varying epsilon values to find clean 4 corners
+                for (epsFactor in listOf(0.015, 0.02, 0.03, 0.04, 0.05)) {
+                    val approx = MatOfPoint2f()
+                    Imgproc.approxPolyDP(hull2f, approx, epsFactor * peri, true)
+                    val pointsArray = approx.toArray()
+
+                    if (pointsArray.size == 4 && Imgproc.isContourConvex(MatOfPoint(*pointsArray))) {
+                        val ordered = orderPoints(pointsArray)
+                        if (isValidRectangularShape(ordered)) {
+                            return arrayOf(
+                                PointF((ordered[0].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[0].y / smallHeight).toFloat().coerceIn(0f, 1f)),
+                                PointF((ordered[1].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[1].y / smallHeight).toFloat().coerceIn(0f, 1f)),
+                                PointF((ordered[2].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[2].y / smallHeight).toFloat().coerceIn(0f, 1f)),
+                                PointF((ordered[3].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[3].y / smallHeight).toFloat().coerceIn(0f, 1f))
+                            )
+                        }
+                    }
+                }
+            }
+
+            return null
+        } catch (e: Exception) {
+            Log.e(TAG, "Error detectando esquinas de documento", e)
+            return null
+        } finally {
+            src?.release()
+            srcSmall?.release()
+            gray?.release()
+            blur?.release()
+            edgesCanny?.release()
+            edgesOtsu?.release()
+            combinedEdges?.release()
+            hierarchy?.release()
+        }
+    }
+
+    /**
+     * Processes full-resolution [Bitmap] to crop and perspective warp the document.
+     */
+    fun processDocument(bitmap: Bitmap, normalizedCorners: Array<PointF>? = null): Bitmap {
+        if (bitmap.isRecycled || bitmap.width <= 0 || bitmap.height <= 0) return bitmap
+
+        val corners = normalizedCorners ?: detectDocumentCorners(bitmap)
+        if (corners == null || corners.size < 4) {
+            return bitmap
+        }
+
+        var srcFull: Mat? = null
+        var srcMat: MatOfPoint2f? = null
+        var dstMat: MatOfPoint2f? = null
+        var perspectiveTransform: Mat? = null
+        var warpedFull: Mat? = null
+
+        try {
+            srcFull = Mat()
+            Utils.bitmapToMat(bitmap, srcFull)
+
+            val fullWidth = srcFull.cols().toDouble()
+            val fullHeight = srcFull.rows().toDouble()
+
+            val tl = Point(corners[0].x * fullWidth, corners[0].y * fullHeight)
+            val tr = Point(corners[1].x * fullWidth, corners[1].y * fullHeight)
+            val br = Point(corners[2].x * fullWidth, corners[2].y * fullHeight)
+            val bl = Point(corners[3].x * fullWidth, corners[3].y * fullHeight)
+
+            val widthA = hypot(br.x - bl.x, br.y - bl.y)
+            val widthB = hypot(tr.x - tl.x, tr.y - tl.y)
+            val maxWidth = max(widthA, widthB).toInt().coerceAtLeast(100)
+
+            val heightA = hypot(tr.x - br.x, tr.y - br.y)
+            val heightB = hypot(tl.x - bl.x, tl.y - bl.y)
+            val maxHeight = max(heightA, heightB).toInt().coerceAtLeast(100)
+
+            srcMat = MatOfPoint2f(tl, tr, br, bl)
+            dstMat = MatOfPoint2f(
+                Point(0.0, 0.0),
+                Point((maxWidth - 1).toDouble(), 0.0),
+                Point((maxWidth - 1).toDouble(), (maxHeight - 1).toDouble()),
+                Point(0.0, (maxHeight - 1).toDouble())
+            )
+
+            perspectiveTransform = Imgproc.getPerspectiveTransform(srcMat, dstMat)
+            warpedFull = Mat()
+            Imgproc.warpPerspective(
+                srcFull,
+                warpedFull,
+                perspectiveTransform,
+                Size(maxWidth.toDouble(), maxHeight.toDouble())
+            )
+
+            val outputBitmap = Bitmap.createBitmap(maxWidth, maxHeight, Bitmap.Config.ARGB_8888)
+            Utils.matToBitmap(warpedFull, outputBitmap)
+            return outputBitmap
+        } catch (e: Exception) {
+            Log.e(TAG, "Error recortando documento", e)
+            return bitmap
+        } finally {
+            srcFull?.release()
+            srcMat?.release()
+            dstMat?.release()
+            perspectiveTransform?.release()
+            warpedFull?.release()
+        }
+    }
+
+    private fun isValidRectangularShape(pts: Array<Point>): Boolean {
+        // Verify internal angles are reasonably close to 90 degrees (between 50 and 130 degrees)
+        for (i in 0..3) {
+            val p1 = pts[i]
+            val p2 = pts[(i + 1) % 4]
+            val p3 = pts[(i + 2) % 4]
+
+            val angle = getAngle(p1, p2, p3)
+            if (angle < 50.0 || angle > 130.0) {
+                return false
+            }
+        }
+        return true
+    }
+
+    private fun getAngle(p1: Point, p2: Point, p3: Point): Double {
+        val dx1 = p1.x - p2.x
+        val dy1 = p1.y - p2.y
+        val dx2 = p3.x - p2.x
+        val dy2 = p3.y - p2.y
+        val angle1 = atan2(dy1, dx1)
+        val angle2 = atan2(dy2, dx2)
+        var diff = abs(Math.toDegrees(angle1 - angle2))
+        if (diff > 180.0) diff = 360.0 - diff
+        return diff
+    }
+
+    private fun orderPoints(pts: Array<Point>): Array<Point> {
+        val ordered = Array(4) { Point() }
+
+        val sums = pts.map { it.x + it.y }
+        ordered[0] = pts[sums.indexOfMin()] // Top-Left
+        ordered[2] = pts[sums.indexOfMax()] // Bottom-Right
+
+        val diffs = pts.map { it.y - it.x }
+        ordered[1] = pts[diffs.indexOfMin()] // Top-Right
+        ordered[3] = pts[diffs.indexOfMax()] // Bottom-Left
+
+        return ordered
+    }
+
+    private fun List<Double>.indexOfMin(): Int = this.indices.minByOrNull { this[it] } ?: 0
+    private fun List<Double>.indexOfMax(): Int = this.indices.maxByOrNull { this[it] } ?: 0
+}

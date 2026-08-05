@@ -1,0 +1,368 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:2:1-39:12
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:2:1-39:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\36045da94eaaae12f8f07432ae057725\transformed\viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.camera:camera-video:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65a4402492178140747ccd1cda879407\transformed\camera-video-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c121afa477641c732be4d75c38a51dc8\transformed\camera-lifecycle-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65164c16c1ca72a0b87c182b6d2965a5\transformed\camera-view-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\47efb98f623ddb22420fea69d48951de\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\37fb3d581d062f4afae7b636e706e0f6\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\43735155f1b6292799e885981ef56bad\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fbf43ec128ae97c46437af3149612e0c\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\11c8a6c5ae1cd5040b7d446311976517\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\875dd2e3912d9f435f2811de002f7484\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d98c31e827031bee5548f74591fc5fd0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f4d0aae1d52905a6c82843490d92d59b\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8a3704df751a50cec2d144502980e6f5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\09fcf89fd048cbfd08b2dd791a9b1dad\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c03b020b316fe3c4341c08eeefa8f1d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b0d65668b6c1f927ac455ceba2f0f642\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\4aae55057472348b8d4f7a7aa490ba79\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\82dd99b2c00a4e3a748566d0e880bc33\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\abfd274fffeda96436b55c0d9081ac3c\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\1dd5f8ce3058233f4639142b16a526b6\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\eb76a78b2c29a3c185c4a8631dbcb18d\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\a62e46b85cbe5f211741002b49ed57f9\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\0c94705dc22af609832db08954bab044\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d04bdc53cdec5a45a0375cd687c556ef\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\de00759614e24fb14f261c60a6e10ff5\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\7197692258d260a8e45f3f29445b8133\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5516e3651081ff511eb90be27400001\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\af42a740ad078f8f7404427ec10a1add\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\bec8358ea86694004a148b65c9376b20\transformed\annotation-experimental-1.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [org.opencv:opencv:4.9.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b93b393a1be46a4a6eaead81ba559b17\transformed\opencv-4.9.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\776a8b6b59d4723315bcfe17b04f216b\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\00e180622c6779eba8f59d7458cc877d\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\746ca3b29807fd18d0108164f96b1315\transformed\exifinterface-1.3.2\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b76a49f2761a39f6cad66c0b042dd1fa\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3ff335aebdf3a7ae63830c1ecf3ced4f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5fc3c60431cc492d7dcfdfb7a028b8d\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fac8b4d9dd429dfa00ea87424079b4ad\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\24bce245d302f227da2d5ca522349ddb\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fd91aae26bc52691fbac52440b129461\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\986b51720a79bd0701b7453f449ccba5\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.camera
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:6:5-8:35
+	android:required
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:8:9-32
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:7:9-47
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:10:22-62
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:11:5-12:38
+	android:maxSdkVersion
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:12:9-35
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:11:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:13:5-14:38
+	android:maxSdkVersion
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:14:9-35
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:13:22-77
+application
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:16:5-37:19
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:16:5-37:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3ff335aebdf3a7ae63830c1ecf3ced4f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3ff335aebdf3a7ae63830c1ecf3ced4f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:23:9-35
+	android:label
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:21:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:19:9-54
+	android:roundIcon
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:22:9-54
+	tools:targetApi
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:25:9-29
+	android:icon
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:20:9-43
+	android:allowBackup
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:17:9-35
+	android:theme
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:24:9-52
+	android:dataExtractionRules
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:18:9-65
+activity#com.example.docscanner.MainActivity
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:27:9-36:20
+	android:screenOrientation
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:30:13-49
+	android:exported
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:29:13-36
+	android:theme
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:31:13-56
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:28:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:32:13-35:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:33:17-69
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:33:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:34:17-77
+	android:name
+		ADDED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml:34:27-74
+uses-sdk
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\36045da94eaaae12f8f07432ae057725\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\36045da94eaaae12f8f07432ae057725\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-video:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65a4402492178140747ccd1cda879407\transformed\camera-video-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65a4402492178140747ccd1cda879407\transformed\camera-video-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c121afa477641c732be4d75c38a51dc8\transformed\camera-lifecycle-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c121afa477641c732be4d75c38a51dc8\transformed\camera-lifecycle-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65164c16c1ca72a0b87c182b6d2965a5\transformed\camera-view-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65164c16c1ca72a0b87c182b6d2965a5\transformed\camera-view-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\47efb98f623ddb22420fea69d48951de\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\47efb98f623ddb22420fea69d48951de\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\37fb3d581d062f4afae7b636e706e0f6\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\37fb3d581d062f4afae7b636e706e0f6\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\43735155f1b6292799e885981ef56bad\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\43735155f1b6292799e885981ef56bad\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fbf43ec128ae97c46437af3149612e0c\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fbf43ec128ae97c46437af3149612e0c\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\11c8a6c5ae1cd5040b7d446311976517\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\11c8a6c5ae1cd5040b7d446311976517\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\875dd2e3912d9f435f2811de002f7484\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\875dd2e3912d9f435f2811de002f7484\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d98c31e827031bee5548f74591fc5fd0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d98c31e827031bee5548f74591fc5fd0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f4d0aae1d52905a6c82843490d92d59b\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f4d0aae1d52905a6c82843490d92d59b\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8a3704df751a50cec2d144502980e6f5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8a3704df751a50cec2d144502980e6f5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\09fcf89fd048cbfd08b2dd791a9b1dad\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\09fcf89fd048cbfd08b2dd791a9b1dad\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c03b020b316fe3c4341c08eeefa8f1d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c03b020b316fe3c4341c08eeefa8f1d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b0d65668b6c1f927ac455ceba2f0f642\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b0d65668b6c1f927ac455ceba2f0f642\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\4aae55057472348b8d4f7a7aa490ba79\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\4aae55057472348b8d4f7a7aa490ba79\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\82dd99b2c00a4e3a748566d0e880bc33\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\82dd99b2c00a4e3a748566d0e880bc33\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\abfd274fffeda96436b55c0d9081ac3c\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\abfd274fffeda96436b55c0d9081ac3c\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\1dd5f8ce3058233f4639142b16a526b6\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\1dd5f8ce3058233f4639142b16a526b6\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\eb76a78b2c29a3c185c4a8631dbcb18d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\eb76a78b2c29a3c185c4a8631dbcb18d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\a62e46b85cbe5f211741002b49ed57f9\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\a62e46b85cbe5f211741002b49ed57f9\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\0c94705dc22af609832db08954bab044\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\0c94705dc22af609832db08954bab044\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d04bdc53cdec5a45a0375cd687c556ef\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d04bdc53cdec5a45a0375cd687c556ef\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\de00759614e24fb14f261c60a6e10ff5\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\de00759614e24fb14f261c60a6e10ff5\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\7197692258d260a8e45f3f29445b8133\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\7197692258d260a8e45f3f29445b8133\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5516e3651081ff511eb90be27400001\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5516e3651081ff511eb90be27400001\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\af42a740ad078f8f7404427ec10a1add\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\af42a740ad078f8f7404427ec10a1add\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\bec8358ea86694004a148b65c9376b20\transformed\annotation-experimental-1.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\bec8358ea86694004a148b65c9376b20\transformed\annotation-experimental-1.3.1\AndroidManifest.xml:20:5-44
+MERGED from [org.opencv:opencv:4.9.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b93b393a1be46a4a6eaead81ba559b17\transformed\opencv-4.9.0\AndroidManifest.xml:5:5-7:41
+MERGED from [org.opencv:opencv:4.9.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b93b393a1be46a4a6eaead81ba559b17\transformed\opencv-4.9.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\776a8b6b59d4723315bcfe17b04f216b\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\776a8b6b59d4723315bcfe17b04f216b\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\00e180622c6779eba8f59d7458cc877d\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\00e180622c6779eba8f59d7458cc877d\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\746ca3b29807fd18d0108164f96b1315\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\746ca3b29807fd18d0108164f96b1315\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b76a49f2761a39f6cad66c0b042dd1fa\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b76a49f2761a39f6cad66c0b042dd1fa\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3ff335aebdf3a7ae63830c1ecf3ced4f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3ff335aebdf3a7ae63830c1ecf3ced4f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5fc3c60431cc492d7dcfdfb7a028b8d\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5fc3c60431cc492d7dcfdfb7a028b8d\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fac8b4d9dd429dfa00ea87424079b4ad\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fac8b4d9dd429dfa00ea87424079b4ad\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\24bce245d302f227da2d5ca522349ddb\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\24bce245d302f227da2d5ca522349ddb\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fd91aae26bc52691fbac52440b129461\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fd91aae26bc52691fbac52440b129461\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\986b51720a79bd0701b7453f449ccba5\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\986b51720a79bd0701b7453f449ccba5\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\AndroidManifest.xml:31:17-103
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.docscanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.docscanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

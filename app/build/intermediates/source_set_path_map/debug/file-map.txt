@@ -1,0 +1,40 @@
+com.example.docscanner.app-cardview-1.0.0-0 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\00e180622c6779eba8f59d7458cc877d\transformed\cardview-1.0.0\res
+com.example.docscanner.app-startup-runtime-1.1.1-1 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\067b18b8d8c6e7fdbd708e861ba065b4\transformed\startup-runtime-1.1.1\res
+com.example.docscanner.app-transition-1.2.0-2 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\09fcf89fd048cbfd08b2dd791a9b1dad\transformed\transition-1.2.0\res
+com.example.docscanner.app-lifecycle-livedata-2.6.1-3 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\0c94705dc22af609832db08954bab044\transformed\lifecycle-livedata-2.6.1\res
+com.example.docscanner.app-fragment-1.3.6-4 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\11c8a6c5ae1cd5040b7d446311976517\transformed\fragment-1.3.6\res
+com.example.docscanner.app-recyclerview-1.1.0-5 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\1dd5f8ce3058233f4639142b16a526b6\transformed\recyclerview-1.1.0\res
+com.example.docscanner.app-appcompat-1.6.1-6 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\37fb3d581d062f4afae7b636e706e0f6\transformed\appcompat-1.6.1\res
+com.example.docscanner.app-camera-core-1.3.1-7 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\3c382605f7e58ecfaa144120888af7ce\transformed\camera-core-1.3.1\res
+com.example.docscanner.app-emoji2-views-helper-1.2.0-8 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\43735155f1b6292799e885981ef56bad\transformed\emoji2-views-helper-1.2.0\res
+com.example.docscanner.app-appcompat-resources-1.6.1-9 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\47efb98f623ddb22420fea69d48951de\transformed\appcompat-resources-1.6.1\res
+com.example.docscanner.app-emoji2-1.2.0-10 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\58b9f6016135144c59251ded54175771\transformed\emoji2-1.2.0\res
+com.example.docscanner.app-camera-view-1.3.1-11 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65164c16c1ca72a0b87c182b6d2965a5\transformed\camera-view-1.3.1\res
+com.example.docscanner.app-camera-video-1.3.1-12 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\65a4402492178140747ccd1cda879407\transformed\camera-video-1.3.1\res
+com.example.docscanner.app-material-1.11.0-13 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\6c07db8082bf62e873ce6212682c5bfa\transformed\material-1.11.0\res
+com.example.docscanner.app-lifecycle-runtime-2.6.1-14 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\7197692258d260a8e45f3f29445b8133\transformed\lifecycle-runtime-2.6.1\res
+com.example.docscanner.app-activity-1.8.0-15 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\875dd2e3912d9f435f2811de002f7484\transformed\activity-1.8.0\res
+com.example.docscanner.app-core-1.12.0-16 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\8ded7378eb56364e67bde59a4f99a923\transformed\core-1.12.0\res
+com.example.docscanner.app-savedstate-1.2.1-17 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\a62e46b85cbe5f211741002b49ed57f9\transformed\savedstate-1.2.1\res
+com.example.docscanner.app-core-ktx-1.12.0-18 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\af42a740ad078f8f7404427ec10a1add\transformed\core-ktx-1.12.0\res
+com.example.docscanner.app-opencv-4.9.0-19 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\b93b393a1be46a4a6eaead81ba559b17\transformed\opencv-4.9.0\res
+com.example.docscanner.app-annotation-experimental-1.3.1-20 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\bec8358ea86694004a148b65c9376b20\transformed\annotation-experimental-1.3.1\res
+com.example.docscanner.app-camera-lifecycle-1.3.1-21 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c121afa477641c732be4d75c38a51dc8\transformed\camera-lifecycle-1.3.1\res
+com.example.docscanner.app-profileinstaller-1.3.0-22 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\c2b919953e48b81b5da998743511905d\transformed\profileinstaller-1.3.0\res
+com.example.docscanner.app-lifecycle-livedata-core-2.6.1-23 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d04bdc53cdec5a45a0375cd687c556ef\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.docscanner.app-camera-camera2-1.3.1-24 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d32522765831301feb9fa90c03c55277\transformed\camera-camera2-1.3.1\res
+com.example.docscanner.app-drawerlayout-1.1.1-25 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\d98c31e827031bee5548f74591fc5fd0\transformed\drawerlayout-1.1.1\res
+com.example.docscanner.app-constraintlayout-2.0.1-26 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\dbe39e4f2f85f9b3b9487e9f8746b63a\transformed\constraintlayout-2.0.1\res
+com.example.docscanner.app-lifecycle-viewmodel-2.6.1-27 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\de00759614e24fb14f261c60a6e10ff5\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.docscanner.app-lifecycle-viewmodel-savedstate-2.6.1-28 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\e5516e3651081ff511eb90be27400001\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.docscanner.app-coordinatorlayout-1.1.0-29 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f4d0aae1d52905a6c82843490d92d59b\transformed\coordinatorlayout-1.1.0\res
+com.example.docscanner.app-lifecycle-process-2.6.1-30 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\f59fbf2e0b8fd9367bd8d7b02a981e38\transformed\lifecycle-process-2.6.1\res
+com.example.docscanner.app-core-runtime-2.2.0-31 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fac8b4d9dd429dfa00ea87424079b4ad\transformed\core-runtime-2.2.0\res
+com.example.docscanner.app-viewpager2-1.0.0-32 C:\Users\Francisco Farfán\.gradle\caches\transforms-3\fbf43ec128ae97c46437af3149612e0c\transformed\viewpager2-1.0.0\res
+com.example.docscanner.app-pngs-33 C:\Users\Francisco Farfán\Downloads\document camera\app\build\generated\res\pngs\debug
+com.example.docscanner.app-resValues-34 C:\Users\Francisco Farfán\Downloads\document camera\app\build\generated\res\resValues\debug
+com.example.docscanner.app-packageDebugResources-35 C:\Users\Francisco Farfán\Downloads\document camera\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.docscanner.app-packageDebugResources-36 C:\Users\Francisco Farfán\Downloads\document camera\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.docscanner.app-merged_res-37 C:\Users\Francisco Farfán\Downloads\document camera\app\build\intermediates\merged_res\debug
+com.example.docscanner.app-debug-38 C:\Users\Francisco Farfán\Downloads\document camera\app\src\debug\res
+com.example.docscanner.app-main-39 C:\Users\Francisco Farfán\Downloads\document camera\app\src\main\res

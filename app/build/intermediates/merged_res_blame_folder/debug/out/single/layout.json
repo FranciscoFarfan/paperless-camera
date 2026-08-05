@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.docscanner.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.docscanner.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-main-39:\\layout\\activity_main.xml"
+    }
+]

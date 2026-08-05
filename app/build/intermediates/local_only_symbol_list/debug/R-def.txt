@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color accent_blue
+color black
+color overlay_dark
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnCapture
+id overlayDocument
+id overlayProcessing
+id viewFinder
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string camera_permission_required
+string document_saved
+string error_capturing
+string processing_document
+style Theme.DocumentCamera
+xml backup_rules
+xml data_extraction_rules

@@ -17,6 +17,7 @@ import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.hypot
 import kotlin.math.max
+import kotlin.math.min
 
 object DocumentScanner {
 
@@ -135,7 +136,7 @@ object DocumentScanner {
 
                     if (pointsArray.size == 4 && Imgproc.isContourConvex(MatOfPoint(*pointsArray))) {
                         val ordered = orderPoints(pointsArray)
-                        if (isValidRectangularShape(ordered)) {
+                        if (isValidDocument(ordered, smallWidth, smallHeight)) {
                             return arrayOf(
                                 PointF((ordered[0].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[0].y / smallHeight).toFloat().coerceIn(0f, 1f)),
                                 PointF((ordered[1].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[1].y / smallHeight).toFloat().coerceIn(0f, 1f)),
@@ -233,18 +234,50 @@ object DocumentScanner {
         }
     }
 
-    private fun isValidRectangularShape(pts: Array<Point>): Boolean {
-        // Verify internal angles are reasonably close to 90 degrees (between 50 and 130 degrees)
+    private fun isValidDocument(
+        pts: Array<Point>,
+        smallWidth: Int,
+        smallHeight: Int
+    ): Boolean {
+        // 1. Internal Angles (Phase 1 Improvement)
+        // Documents should be roughly rectangular. We use a tighter range (65-115 degrees)
+        // to filter out highly skewed quadrilaterals that aren't documents.
         for (i in 0..3) {
             val p1 = pts[i]
             val p2 = pts[(i + 1) % 4]
             val p3 = pts[(i + 2) % 4]
-
             val angle = getAngle(p1, p2, p3)
-            if (angle < 50.0 || angle > 130.0) {
-                return false
-            }
+            if (angle < 65.0 || angle > 115.0) return false
         }
+
+        // 2. Aspect Ratio & Parallelism (Phase 1.1)
+        // We measure the lengths of the four sides.
+        val w1 = hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) // top
+        val w2 = hypot(pts[2].x - pts[3].x, pts[2].y - pts[3].y) // bottom
+        val h1 = hypot(pts[0].x - pts[3].x, pts[0].y - pts[3].y) // left
+        val h2 = hypot(pts[1].x - pts[2].x, pts[1].y - pts[2].y) // right
+        
+        val maxWidth = max(w1, w2)
+        val maxHeight = max(h1, h2)
+        if (maxWidth <= 0 || maxHeight <= 0) return false
+
+        // Parallelism: Opposite sides shouldn't differ by more than 30% in length
+        if (abs(w1 - w2) / maxWidth > 0.3) return false
+        if (abs(h1 - h2) / maxHeight > 0.3) return false
+
+        val ratio = if (maxWidth > maxHeight) maxWidth / maxHeight else maxHeight / maxWidth
+        // Reject squares (ratio < 1.05) or very thin objects (ratio > 2.2)
+        if (ratio < 1.05 || ratio > 2.2) return false
+
+        // 3. Centrality (Phase 1.3)
+        // The center of the document should be relatively close to the screen center.
+        val centerX = (pts[0].x + pts[1].x + pts[2].x + pts[3].x) / 4.0
+        val centerY = (pts[0].y + pts[1].y + pts[2].y + pts[3].y) / 4.0
+        val distToCenter = hypot(centerX - smallWidth / 2.0, centerY - smallHeight / 2.0)
+        val maxDist = hypot(smallWidth / 2.0, smallHeight / 2.0)
+        
+        if (distToCenter > maxDist * 0.5) return false
+
         return true
     }
 

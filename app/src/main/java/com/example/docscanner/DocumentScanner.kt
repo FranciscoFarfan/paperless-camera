@@ -7,10 +7,12 @@ import org.opencv.android.Utils
 import org.opencv.core.Core
 import org.opencv.core.CvType
 import org.opencv.core.Mat
+import org.opencv.core.MatOfDouble
 import org.opencv.core.MatOfInt
 import org.opencv.core.MatOfPoint
 import org.opencv.core.MatOfPoint2f
 import org.opencv.core.Point
+import org.opencv.core.Scalar
 import org.opencv.core.Size
 import org.opencv.imgproc.Imgproc
 import kotlin.math.abs
@@ -136,7 +138,7 @@ object DocumentScanner {
 
                     if (pointsArray.size == 4 && Imgproc.isContourConvex(MatOfPoint(*pointsArray))) {
                         val ordered = orderPoints(pointsArray)
-                        if (isValidDocument(ordered, smallWidth, smallHeight)) {
+                        if (isValidDocument(ordered, gray, smallWidth, smallHeight)) {
                             return arrayOf(
                                 PointF((ordered[0].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[0].y / smallHeight).toFloat().coerceIn(0f, 1f)),
                                 PointF((ordered[1].x / smallWidth).toFloat().coerceIn(0f, 1f), (ordered[1].y / smallHeight).toFloat().coerceIn(0f, 1f)),
@@ -236,6 +238,7 @@ object DocumentScanner {
 
     private fun isValidDocument(
         pts: Array<Point>,
+        gray: Mat,
         smallWidth: Int,
         smallHeight: Int
     ): Boolean {
@@ -278,6 +281,32 @@ object DocumentScanner {
         
         // Forced centrality: must be within 35% of the center distance
         if (distToCenter > maxDist * 0.35) return false
+
+        // 4. Color & Texture Analysis (Phase 2)
+        // We check if the interior of the detected polygon looks like a document.
+        // We use the original grayscale (gray) instead of clahe to get real luminosity.
+        val mask = Mat.zeros(gray.size(), CvType.CV_8UC1)
+        val contour = MatOfPoint(*pts)
+        Imgproc.drawContours(mask, listOf(contour), -1, Scalar(255.0), -1)
+
+        val mean = MatOfDouble()
+        val stddev = MatOfDouble()
+        Core.meanStdDev(gray, mean, stddev, mask)
+        
+        val avgBrightness = mean.get(0, 0)[0]
+        val stdDeviation = stddev.get(0, 0)[0]
+
+        // Clean up resources immediately
+        mask.release()
+        contour.release()
+        mean.release()
+        stddev.release()
+
+        // White paper detection:
+        // - avgBrightness: Usually > 120-130. We use 110 to allow for some shadows.
+        // - stdDeviation: Low for plain paper, high for keyboards/busy backgrounds (> 60-70).
+        if (avgBrightness < 110.0) return false // Ignores dark objects like black keyboards
+        if (stdDeviation > 65.0) return false  // Ignores objects with too much texture/detail
 
         return true
     }

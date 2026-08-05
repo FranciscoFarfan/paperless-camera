@@ -34,9 +34,10 @@ object DocumentScanner {
         var src: Mat? = null
         var srcSmall: Mat? = null
         var gray: Mat? = null
+        var clahe: Mat? = null
         var blur: Mat? = null
         var edgesCanny: Mat? = null
-        var edgesOtsu: Mat? = null
+        var edgesAdaptive: Mat? = null
         var combinedEdges: Mat? = null
         var hierarchy: Mat? = null
 
@@ -61,25 +62,46 @@ object DocumentScanner {
             gray = Mat()
             Imgproc.cvtColor(srcSmall, gray, Imgproc.COLOR_RGBA2GRAY)
 
-            // 2. Bilateral Filter to preserve edges while smoothing internal text/texture
+            // 2. CLAHE: normalize local contrast before anything else.
+            //    This is the key improvement for low-contrast scenes (white paper on beige table,
+            //    dark background, shadows, etc.). clipLimit=3 and 8x8 tiles are a good balance.
+            clahe = Mat()
+            val claheProcessor = Imgproc.createCLAHE(3.0, Size(8.0, 8.0))
+            claheProcessor.apply(gray, clahe)
+
+            // 3. Bilateral Filter to preserve edges while smoothing internal text/texture
             blur = Mat()
-            Imgproc.bilateralFilter(gray, blur, 9, 75.0, 75.0)
+            Imgproc.bilateralFilter(clahe, blur, 9, 75.0, 75.0)
 
-            // 3. Multi-thresholding: Canny + Otsu Thresholding
+            // 4. Auto-Canny: calculate thresholds from the image's actual pixel median
+            //    instead of hardcoded values. Adapts automatically to scene brightness.
+            val sigma = 0.33
+            val median = computeMedian(blur)
+            val lowerThresh = ((1.0 - sigma) * median).coerceIn(0.0, 255.0)
+            val upperThresh = ((1.0 + sigma) * median).coerceIn(0.0, 255.0)
             edgesCanny = Mat()
-            Imgproc.Canny(blur, edgesCanny, 50.0, 150.0)
+            Imgproc.Canny(blur, edgesCanny, lowerThresh, upperThresh)
 
-            edgesOtsu = Mat()
-            Imgproc.threshold(blur, edgesOtsu, 0.0, 255.0, Imgproc.THRESH_BINARY + Imgproc.THRESH_OTSU)
-            Imgproc.Canny(edgesOtsu, edgesOtsu, 50.0, 150.0)
+            // 5. Adaptive Threshold edge map: responds to local illumination changes
+            //    (better than Otsu's global threshold in uneven lighting).
+            edgesAdaptive = Mat()
+            Imgproc.adaptiveThreshold(
+                blur, edgesAdaptive, 255.0,
+                Imgproc.ADAPTIVE_THRESH_GAUSSIAN_C,
+                Imgproc.THRESH_BINARY_INV,
+                11, 2.0
+            )
+            Imgproc.Canny(edgesAdaptive, edgesAdaptive, lowerThresh, upperThresh)
 
             // Combine both edge maps
             combinedEdges = Mat()
-            Core.bitwise_or(edgesCanny, edgesOtsu, combinedEdges)
+            Core.bitwise_or(edgesCanny, edgesAdaptive, combinedEdges)
 
-            // Morphological Closing with a clean 3x3 kernel
+            // Morphological Closing: connect broken edge segments, then a Dilate
+            // pass to thicken weak edges so contour finding is more reliable.
             val kernel = Imgproc.getStructuringElement(Imgproc.MORPH_RECT, Size(3.0, 3.0))
             Imgproc.morphologyEx(combinedEdges, combinedEdges, Imgproc.MORPH_CLOSE, kernel)
+            Imgproc.dilate(combinedEdges, combinedEdges, kernel)
 
             // 4. Find Contours
             val contours = ArrayList<MatOfPoint>()
@@ -133,9 +155,10 @@ object DocumentScanner {
             src?.release()
             srcSmall?.release()
             gray?.release()
+            clahe?.release()
             blur?.release()
             edgesCanny?.release()
-            edgesOtsu?.release()
+            edgesAdaptive?.release()
             combinedEdges?.release()
             hierarchy?.release()
         }
@@ -253,4 +276,37 @@ object DocumentScanner {
 
     private fun List<Double>.indexOfMin(): Int = this.indices.minByOrNull { this[it] } ?: 0
     private fun List<Double>.indexOfMax(): Int = this.indices.maxByOrNull { this[it] } ?: 0
+
+    /**
+     * Computes the median pixel intensity of a grayscale [Mat] using its histogram.
+     * Used to derive automatic Canny thresholds that adapt to the actual brightness of the scene.
+     */
+    private fun computeMedian(gray: Mat): Double {
+        val hist = Mat()
+        val channels = org.opencv.core.MatOfInt(0)
+        val histSize = org.opencv.core.MatOfInt(256)
+        val ranges = org.opencv.core.MatOfFloat(0f, 256f)
+        Imgproc.calcHist(listOf(gray), channels, Mat(), hist, histSize, ranges)
+
+        val totalPixels = gray.rows() * gray.cols()
+        val halfTotal = totalPixels / 2.0
+
+        var cumulative = 0.0
+        for (i in 0 until 256) {
+            cumulative += hist.get(i, 0)[0]
+            if (cumulative >= halfTotal) {
+                channels.release()
+                histSize.release()
+                ranges.release()
+                hist.release()
+                return i.toDouble()
+            }
+        }
+
+        channels.release()
+        histSize.release()
+        ranges.release()
+        hist.release()
+        return 127.0 // fallback
+    }
 }

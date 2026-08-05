@@ -266,8 +266,8 @@ object DocumentScanner {
         if (abs(h1 - h2) / maxHeight > 0.3) return false
 
         val ratio = if (maxWidth > maxHeight) maxWidth / maxHeight else maxHeight / maxWidth
-        // Reject squares (ratio < 1.05) or very thin objects (ratio > 2.2)
-        if (ratio < 1.05 || ratio > 2.2) return false
+        // Reject squares (ratio < 1.05) or very thin objects (up to 4.4 for long documents)
+        if (ratio < 1.05 || ratio > 4.4) return false
 
         // 3. Centrality (Phase 1.3)
         // The center of the document should be relatively close to the screen center.
@@ -276,7 +276,8 @@ object DocumentScanner {
         val distToCenter = hypot(centerX - smallWidth / 2.0, centerY - smallHeight / 2.0)
         val maxDist = hypot(smallWidth / 2.0, smallHeight / 2.0)
         
-        if (distToCenter > maxDist * 0.5) return false
+        // Forced centrality: must be within 35% of the center distance
+        if (distToCenter > maxDist * 0.35) return false
 
         return true
     }

@@ -17,6 +17,8 @@ class DocumentOverlayView @JvmOverloads constructor(
 
     // Normalized points (0.0 to 1.0)
     private var normalizedCorners: Array<PointF>? = null
+    // Camera Aspect Ratio in portrait (width / height) = 480 / 640 = 0.75
+    var cameraAspect: Float = 0.75f
 
     private val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = Color.parseColor("#4000FF66") // Semi-transparent bright green
@@ -51,11 +53,16 @@ class DocumentOverlayView @JvmOverloads constructor(
 
         val viewWidth = width.toFloat()
         val viewHeight = height.toFloat()
+        if (viewWidth <= 0 || viewHeight <= 0) return
 
-        val p0 = PointF(corners[0].x * viewWidth, corners[0].y * viewHeight)
-        val p1 = PointF(corners[1].x * viewWidth, corners[1].y * viewHeight)
-        val p2 = PointF(corners[2].x * viewWidth, corners[2].y * viewHeight)
-        val p3 = PointF(corners[3].x * viewWidth, corners[3].y * viewHeight)
+        // Calculate actual height of camera preview frame inside FIT_CENTER view
+        val previewHeight = viewWidth / cameraAspect
+        val previewTop = (viewHeight - previewHeight) / 2f
+
+        val p0 = PointF(corners[0].x * viewWidth, previewTop + (corners[0].y * previewHeight))
+        val p1 = PointF(corners[1].x * viewWidth, previewTop + (corners[1].y * previewHeight))
+        val p2 = PointF(corners[2].x * viewWidth, previewTop + (corners[2].y * previewHeight))
+        val p3 = PointF(corners[3].x * viewWidth, previewTop + (corners[3].y * previewHeight))
 
         path.reset()
         path.moveTo(p0.x, p0.y)

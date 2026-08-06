@@ -1,15 +1,15 @@
 [
     {
+        "merged": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-mergeDebugResources-52:\\layout\\activity_crop.xml",
+        "source": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-main-55:\\layout\\activity_crop.xml"
+    },
+    {
         "merged": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-mergeDebugResources-52:\\layout\\activity_main.xml",
         "source": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-main-55:\\layout\\activity_main.xml"
     },
     {
         "merged": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-mergeDebugResources-52:\\layout\\activity_settings.xml",
         "source": "C:\\Users\\Francisco Farfán\\.gradle\\daemon\\8.4\\com.example.docscanner.app-main-55:\\layout\\activity_settings.xml"
-    },
-    {
-        "merged": "com.example.docscanner.app-mergeDebugResources-52:/layout/activity_crop.xml",
-        "source": "com.example.docscanner.app-main-55:/layout/activity_crop.xml"
     },
     {
         "merged": "com.example.docscanner.app-mergeDebugResources-52:/layout/activity_main.xml",

@@ -19,6 +19,7 @@
     <string name="error_loading_image">Error al cargar imagen</string>
     <string name="error_processing">Error al procesar: %1$s</string>
     <string name="fill_all_fields">Por favor complete todos los campos</string>
+    <string name="manual_capture">Captura manual</string>
     <string name="open_gallery">Abrir Galería</string>
     <string name="processing_document">Procesando y recortando documento...</string>
     <string name="save_button">Guardar</string>

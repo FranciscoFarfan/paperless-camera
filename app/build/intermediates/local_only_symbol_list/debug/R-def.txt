@@ -9,6 +9,7 @@ drawable ic_launcher_foreground
 id btnCapture
 id btnConfirmCrop
 id btnGallery
+id btnManualCapture
 id btnSave
 id btnSettings
 id btnTest
@@ -45,6 +46,7 @@ string error_capturing
 string error_loading_image
 string error_processing
 string fill_all_fields
+string manual_capture
 string open_gallery
 string processing_document
 string save_button

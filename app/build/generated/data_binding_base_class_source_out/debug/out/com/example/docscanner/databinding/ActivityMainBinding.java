@@ -33,6 +33,9 @@ public final class ActivityMainBinding implements ViewBinding {
   public final FloatingActionButton btnGallery;
 
   @NonNull
+  public final FloatingActionButton btnManualCapture;
+
+  @NonNull
   public final ImageButton btnSettings;
 
   @NonNull
@@ -61,14 +64,15 @@ public final class ActivityMainBinding implements ViewBinding {
 
   private ActivityMainBinding(@NonNull ConstraintLayout rootView,
       @NonNull FloatingActionButton btnCapture, @NonNull FloatingActionButton btnGallery,
-      @NonNull ImageButton btnSettings, @NonNull CardView cardUploadStatus,
-      @NonNull LinearLayout layoutTopActions, @NonNull DocumentOverlayView overlayDocument,
-      @NonNull FrameLayout overlayProcessing, @NonNull TextView tvConnectionStatus,
-      @NonNull TextView tvUploadStatus, @NonNull View viewConnectionIndicator,
-      @NonNull PreviewView viewFinder) {
+      @NonNull FloatingActionButton btnManualCapture, @NonNull ImageButton btnSettings,
+      @NonNull CardView cardUploadStatus, @NonNull LinearLayout layoutTopActions,
+      @NonNull DocumentOverlayView overlayDocument, @NonNull FrameLayout overlayProcessing,
+      @NonNull TextView tvConnectionStatus, @NonNull TextView tvUploadStatus,
+      @NonNull View viewConnectionIndicator, @NonNull PreviewView viewFinder) {
     this.rootView = rootView;
     this.btnCapture = btnCapture;
     this.btnGallery = btnGallery;
+    this.btnManualCapture = btnManualCapture;
     this.btnSettings = btnSettings;
     this.cardUploadStatus = cardUploadStatus;
     this.layoutTopActions = layoutTopActions;
@@ -116,6 +120,12 @@ public final class ActivityMainBinding implements ViewBinding {
       id = R.id.btnGallery;
       FloatingActionButton btnGallery = ViewBindings.findChildViewById(rootView, id);
       if (btnGallery == null) {
+        break missingId;
+      }
+
+      id = R.id.btnManualCapture;
+      FloatingActionButton btnManualCapture = ViewBindings.findChildViewById(rootView, id);
+      if (btnManualCapture == null) {
         break missingId;
       }
 
@@ -174,8 +184,9 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((ConstraintLayout) rootView, btnCapture, btnGallery,
-          btnSettings, cardUploadStatus, layoutTopActions, overlayDocument, overlayProcessing,
-          tvConnectionStatus, tvUploadStatus, viewConnectionIndicator, viewFinder);
+          btnManualCapture, btnSettings, cardUploadStatus, layoutTopActions, overlayDocument,
+          overlayProcessing, tvConnectionStatus, tvUploadStatus, viewConnectionIndicator,
+          viewFinder);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

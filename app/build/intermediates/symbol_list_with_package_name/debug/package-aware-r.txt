@@ -3176,6 +3176,7 @@ id bounce
 id btnCapture
 id btnConfirmCrop
 id btnGallery
+id btnManualCapture
 id btnSave
 id btnSettings
 id btnTest
@@ -3877,6 +3878,7 @@ string m3_sys_motion_easing_linear
 string m3_sys_motion_easing_standard
 string m3_sys_motion_easing_standard_accelerate
 string m3_sys_motion_easing_standard_decelerate
+string manual_capture
 string material_clock_display_divider
 string material_clock_toggle_content_description
 string material_hour_24h_suffix

@@ -3175,6 +3175,7 @@ int id bounce 0x7f08005a
 int id btnCapture 0x7f08005b
 int id btnConfirmCrop 0x7f0801e4
 int id btnGallery 0x7f0801e5
+int id btnManualCapture 0x7f0801e9
 int id btnSave 0x7f08005c
 int id btnSettings 0x7f08005d
 int id btnTest 0x7f0801e0
@@ -3876,6 +3877,7 @@ int string m3_sys_motion_easing_linear 0x7f0f004b
 int string m3_sys_motion_easing_standard 0x7f0f004c
 int string m3_sys_motion_easing_standard_accelerate 0x7f0f004d
 int string m3_sys_motion_easing_standard_decelerate 0x7f0f004e
+int string manual_capture 0x7f0f00c6
 int string material_clock_display_divider 0x7f0f004f
 int string material_clock_toggle_content_description 0x7f0f0050
 int string material_hour_24h_suffix 0x7f0f0051

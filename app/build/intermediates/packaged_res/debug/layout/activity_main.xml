@@ -126,6 +126,17 @@
             app:backgroundTint="@color/white"
             app:tint="@color/black"
             app:srcCompat="@android:drawable/ic_menu_camera" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnManualCapture"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:contentDescription="@string/manual_capture"
+            app:fabCustomSize="56dp"
+            app:backgroundTint="@color/white"
+            app:tint="@color/black"
+            app:srcCompat="@android:drawable/ic_menu_edit" />
     </LinearLayout>
 
     <!-- Processing Indicator Overlay -->

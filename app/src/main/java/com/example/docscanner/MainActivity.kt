@@ -84,6 +84,10 @@ class MainActivity : AppCompatActivity() {
             takePhotoAndProcess()
         }
 
+        binding.btnManualCapture.setOnClickListener {
+            takePhotoForManualCrop()
+        }
+
         binding.btnSettings.setOnClickListener {
             startActivity(android.content.Intent(this, SettingsActivity::class.java))
         }
@@ -308,6 +312,56 @@ class MainActivity : AppCompatActivity() {
                         getString(R.string.error_capturing, exception.message),
                         Toast.LENGTH_SHORT
                     ).show()
+                }
+            }
+        )
+    }
+
+    private fun takePhotoForManualCrop() {
+        val capture = imageCapture ?: return
+
+        binding.overlayProcessing.visibility = View.VISIBLE
+
+        capture.takePicture(
+            ContextCompat.getMainExecutor(this),
+            object : ImageCapture.OnImageCapturedCallback() {
+                override fun onCaptureSuccess(imageProxy: ImageProxy) {
+                    val bitmap = imageProxyToBitmap(imageProxy)
+                    imageProxy.close()
+
+                    if (bitmap == null) {
+                        binding.overlayProcessing.visibility = View.GONE
+                        Toast.makeText(this@MainActivity, "Error al capturar la imagen", Toast.LENGTH_SHORT).show()
+                        return
+                    }
+
+                    lifecycleScope.launch(Dispatchers.IO) {
+                        try {
+                            val tempFile = File(cacheDir, "manual_crop_source_${System.currentTimeMillis()}.jpg")
+                            FileOutputStream(tempFile).use { out ->
+                                bitmap.compress(Bitmap.CompressFormat.JPEG, 100, out)
+                            }
+                            
+                            val uri = android.net.Uri.fromFile(tempFile)
+
+                            withContext(Dispatchers.Main) {
+                                binding.overlayProcessing.visibility = View.GONE
+                                val intent = android.content.Intent(this@MainActivity, CropActivity::class.java)
+                                intent.putExtra("image_uri", uri.toString())
+                                startActivity(intent)
+                            }
+                        } catch (e: Exception) {
+                            withContext(Dispatchers.Main) {
+                                binding.overlayProcessing.visibility = View.GONE
+                                Toast.makeText(this@MainActivity, "Error al guardar imagen para edición", Toast.LENGTH_SHORT).show()
+                            }
+                        }
+                    }
+                }
+
+                override fun onError(exception: ImageCaptureException) {
+                    binding.overlayProcessing.visibility = View.GONE
+                    Toast.makeText(this@MainActivity, "Error de captura: ${exception.message}", Toast.LENGTH_SHORT).show()
                 }
             }
         )

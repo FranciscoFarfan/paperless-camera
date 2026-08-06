@@ -61,7 +61,7 @@ class CropActivity : AppCompatActivity() {
                 }
             } catch (e: Exception) {
                 withContext(Dispatchers.Main) {
-                    Toast.makeText(this@CropActivity, "Error al cargar imagen", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this@CropActivity, getString(R.string.error_loading_image), Toast.LENGTH_SHORT).show()
                     finish()
                 }
             }
@@ -152,14 +152,14 @@ class CropActivity : AppCompatActivity() {
                 WorkManager.getInstance(this@CropActivity).enqueue(uploadRequest)
 
                 withContext(Dispatchers.Main) {
-                    Toast.makeText(this@CropActivity, "Documento en cola de subida", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this@CropActivity, getString(R.string.enqueued_ok), Toast.LENGTH_SHORT).show()
                     finish()
                 }
             } catch (e: Exception) {
                 withContext(Dispatchers.Main) {
                     binding.pbCrop.visibility = View.GONE
                     binding.btnConfirmCrop.isEnabled = true
-                    Toast.makeText(this@CropActivity, "Error al procesar: ${e.message}", Toast.LENGTH_LONG).show()
+                    Toast.makeText(this@CropActivity, getString(R.string.error_processing, e.message), Toast.LENGTH_LONG).show()
                 }
             }
         }

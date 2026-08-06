@@ -8,7 +8,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Configuración Paperless-ngx"
+        android:text="@string/settings_title"
         android:textSize="20sp"
         android:textStyle="bold"
         android:layout_marginBottom="24dp" />
@@ -16,7 +16,7 @@
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="URL del Servidor (ej: http://192.168.1.100:8000)">
+        android:hint="@string/url_hint">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etUrl"
@@ -29,7 +29,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:hint="API Token">
+        android:hint="@string/token_hint">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etToken"
@@ -39,10 +39,18 @@
     </com.google.android.material.textfield.TextInputLayout>
 
     <Button
+        android:id="@+id/btnTest"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/test_connection" />
+
+    <Button
         android:id="@+id/btnSave"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
-        android:text="Guardar" />
+        android:layout_marginTop="16dp"
+        android:text="@string/save_button" />
 
 </LinearLayout>

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.docscanner.app-mergeDebugResources-35:/values-v28/values-v28.xml",
+            "outputFile": "com.example.docscanner.app-mergeDebugResources-51:/values-v28/values-v28.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Francisco Farfán\\.gradle\\caches\\transforms-3\\6c07db8082bf62e873ce6212682c5bfa\\transformed\\material-1.11.0\\res\\values-v28\\values-v28.xml",

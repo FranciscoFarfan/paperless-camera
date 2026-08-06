@@ -5,9 +5,13 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
+import android.widget.ImageButton;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.camera.view.PreviewView;
+import androidx.cardview.widget.CardView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
@@ -26,21 +30,53 @@ public final class ActivityMainBinding implements ViewBinding {
   public final FloatingActionButton btnCapture;
 
   @NonNull
+  public final FloatingActionButton btnGallery;
+
+  @NonNull
+  public final ImageButton btnSettings;
+
+  @NonNull
+  public final CardView cardUploadStatus;
+
+  @NonNull
+  public final LinearLayout layoutTopActions;
+
+  @NonNull
   public final DocumentOverlayView overlayDocument;
 
   @NonNull
   public final FrameLayout overlayProcessing;
 
   @NonNull
+  public final TextView tvConnectionStatus;
+
+  @NonNull
+  public final TextView tvUploadStatus;
+
+  @NonNull
+  public final View viewConnectionIndicator;
+
+  @NonNull
   public final PreviewView viewFinder;
 
   private ActivityMainBinding(@NonNull ConstraintLayout rootView,
-      @NonNull FloatingActionButton btnCapture, @NonNull DocumentOverlayView overlayDocument,
-      @NonNull FrameLayout overlayProcessing, @NonNull PreviewView viewFinder) {
+      @NonNull FloatingActionButton btnCapture, @NonNull FloatingActionButton btnGallery,
+      @NonNull ImageButton btnSettings, @NonNull CardView cardUploadStatus,
+      @NonNull LinearLayout layoutTopActions, @NonNull DocumentOverlayView overlayDocument,
+      @NonNull FrameLayout overlayProcessing, @NonNull TextView tvConnectionStatus,
+      @NonNull TextView tvUploadStatus, @NonNull View viewConnectionIndicator,
+      @NonNull PreviewView viewFinder) {
     this.rootView = rootView;
     this.btnCapture = btnCapture;
+    this.btnGallery = btnGallery;
+    this.btnSettings = btnSettings;
+    this.cardUploadStatus = cardUploadStatus;
+    this.layoutTopActions = layoutTopActions;
     this.overlayDocument = overlayDocument;
     this.overlayProcessing = overlayProcessing;
+    this.tvConnectionStatus = tvConnectionStatus;
+    this.tvUploadStatus = tvUploadStatus;
+    this.viewConnectionIndicator = viewConnectionIndicator;
     this.viewFinder = viewFinder;
   }
 
@@ -77,6 +113,30 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btnGallery;
+      FloatingActionButton btnGallery = ViewBindings.findChildViewById(rootView, id);
+      if (btnGallery == null) {
+        break missingId;
+      }
+
+      id = R.id.btnSettings;
+      ImageButton btnSettings = ViewBindings.findChildViewById(rootView, id);
+      if (btnSettings == null) {
+        break missingId;
+      }
+
+      id = R.id.cardUploadStatus;
+      CardView cardUploadStatus = ViewBindings.findChildViewById(rootView, id);
+      if (cardUploadStatus == null) {
+        break missingId;
+      }
+
+      id = R.id.layoutTopActions;
+      LinearLayout layoutTopActions = ViewBindings.findChildViewById(rootView, id);
+      if (layoutTopActions == null) {
+        break missingId;
+      }
+
       id = R.id.overlayDocument;
       DocumentOverlayView overlayDocument = ViewBindings.findChildViewById(rootView, id);
       if (overlayDocument == null) {
@@ -89,14 +149,33 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvConnectionStatus;
+      TextView tvConnectionStatus = ViewBindings.findChildViewById(rootView, id);
+      if (tvConnectionStatus == null) {
+        break missingId;
+      }
+
+      id = R.id.tvUploadStatus;
+      TextView tvUploadStatus = ViewBindings.findChildViewById(rootView, id);
+      if (tvUploadStatus == null) {
+        break missingId;
+      }
+
+      id = R.id.viewConnectionIndicator;
+      View viewConnectionIndicator = ViewBindings.findChildViewById(rootView, id);
+      if (viewConnectionIndicator == null) {
+        break missingId;
+      }
+
       id = R.id.viewFinder;
       PreviewView viewFinder = ViewBindings.findChildViewById(rootView, id);
       if (viewFinder == null) {
         break missingId;
       }
 
-      return new ActivityMainBinding((ConstraintLayout) rootView, btnCapture, overlayDocument,
-          overlayProcessing, viewFinder);
+      return new ActivityMainBinding((ConstraintLayout) rootView, btnCapture, btnGallery,
+          btnSettings, cardUploadStatus, layoutTopActions, overlayDocument, overlayProcessing,
+          tvConnectionStatus, tvUploadStatus, viewConnectionIndicator, viewFinder);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -24,12 +24,19 @@ import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.Observer
 import androidx.lifecycle.lifecycleScope
+import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.WorkInfo
+import androidx.work.WorkManager
+import androidx.work.workDataOf
 import com.example.docscanner.databinding.ActivityMainBinding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.opencv.android.OpenCVLoader
+import java.io.File
+import java.io.FileOutputStream
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
@@ -38,6 +45,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private var imageCapture: ImageCapture? = null
     private lateinit var cameraExecutor: ExecutorService
+    private lateinit var settings: PaperlessSettings
     @Volatile private var latestCorners: Array<PointF>? = null
     private var smoothedCorners: Array<PointF>? = null
     private var missingFramesCount = 0
@@ -75,6 +83,73 @@ class MainActivity : AppCompatActivity() {
         binding.btnCapture.setOnClickListener {
             takePhotoAndProcess()
         }
+
+        binding.btnSettings.setOnClickListener {
+            startActivity(android.content.Intent(this, SettingsActivity::class.java))
+        }
+
+        binding.btnGallery.setOnClickListener {
+            pickImageLauncher.launch("image/*")
+        }
+
+        settings = PaperlessSettings(this)
+        observeUploadQueue()
+    }
+
+    private val pickImageLauncher = registerForActivityResult(ActivityResultContracts.GetContent()) { uri ->
+        uri?.let {
+            val intent = android.content.Intent(this, CropActivity::class.java)
+            intent.putExtra("image_uri", it.toString())
+            startActivity(intent)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        checkPaperlessConnection()
+    }
+
+    private fun checkPaperlessConnection() {
+        if (!settings.isValid) {
+            updateConnectionStatus(false, getString(R.string.disconnected))
+            return
+        }
+
+        lifecycleScope.launch(Dispatchers.IO) {
+            val result = PaperlessClient.testConnection(settings.url, settings.token)
+            withContext(Dispatchers.Main) {
+                if (result.isSuccess) {
+                    updateConnectionStatus(true, getString(R.string.connected))
+                } else {
+                    updateConnectionStatus(false, getString(R.string.disconnected))
+                }
+            }
+        }
+    }
+
+    private fun updateConnectionStatus(connected: Boolean, text: String) {
+        binding.tvConnectionStatus.text = text
+        val color = if (connected) {
+            android.graphics.Color.GREEN
+        } else {
+            android.graphics.Color.RED
+        }
+        binding.viewConnectionIndicator.setBackgroundColor(color)
+    }
+
+    private fun observeUploadQueue() {
+        WorkManager.getInstance(this).getWorkInfosByTagLiveData("paperless_upload")
+            .observe(this, Observer { workInfos ->
+                val runningCount = workInfos.count { it.state == WorkInfo.State.RUNNING }
+                val enqueuedCount = workInfos.count { it.state == WorkInfo.State.ENQUEUED }
+                
+                if (runningCount > 0 || enqueuedCount > 0) {
+                    binding.cardUploadStatus.visibility = View.VISIBLE
+                    binding.tvUploadStatus.text = getString(R.string.upload_queue_status, enqueuedCount)
+                } else {
+                    binding.cardUploadStatus.visibility = View.GONE
+                }
+            })
     }
 
     private fun startCamera() {
@@ -188,15 +263,28 @@ class MainActivity : AppCompatActivity() {
                     lifecycleScope.launch(Dispatchers.Default) {
                         try {
                             val croppedBitmap = DocumentScanner.processDocument(bitmap, capturedCorners)
-                            val savedPath = StorageUtils.saveBitmapToDocuments(this@MainActivity, croppedBitmap)
+                            
+                            // Save to a temporary file for uploading
+                            val tempFile = File(cacheDir, "upload_${System.currentTimeMillis()}.jpg")
+                            FileOutputStream(tempFile).use { out ->
+                                croppedBitmap.compress(Bitmap.CompressFormat.JPEG, 95, out)
+                            }
+
+                            // Enqueue upload
+                            val uploadRequest = OneTimeWorkRequestBuilder<PaperlessUploadWorker>()
+                                .setInputData(workDataOf("file_path" to tempFile.absolutePath))
+                                .addTag("paperless_upload")
+                                .build()
+                            
+                            WorkManager.getInstance(this@MainActivity).enqueue(uploadRequest)
 
                             withContext(Dispatchers.Main) {
                                 binding.overlayProcessing.visibility = View.GONE
-                                Toast.makeText(
-                                    this@MainActivity,
-                                    getString(R.string.document_saved, savedPath),
-                                    Toast.LENGTH_LONG
-                                ).show()
+                                if (!settings.isValid) {
+                                    Toast.makeText(this@MainActivity, "Documento en cola. Configure las credenciales para subir.", Toast.LENGTH_LONG).show()
+                                } else {
+                                    Toast.makeText(this@MainActivity, "Documento capturado y en cola de subida", Toast.LENGTH_SHORT).show()
+                                }
                             }
                         } catch (e: Exception) {
                             Log.e(TAG, "Error durante el procesamiento", e)

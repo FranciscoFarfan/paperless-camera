@@ -13,12 +13,26 @@ class PaperlessSettings(context: Context) {
 
     var url: String
         get() = prefs.getString(KEY_URL, "") ?: ""
-        set(value) = prefs.edit().putString(KEY_URL, value).apply()
+        set(value) {
+            prefs.edit().putString(KEY_URL, value).apply()
+        }
 
     var token: String
         get() = prefs.getString(KEY_TOKEN, "") ?: ""
-        set(value) = prefs.edit().putString(KEY_TOKEN, value).apply()
+        set(value) {
+            prefs.edit().putString(KEY_TOKEN, value).apply()
+        }
+
+    val normalizedUrl: String
+        get() {
+            var rawUrl = url.trim().trimEnd('/')
+            if (rawUrl.isBlank()) return ""
+            if (!rawUrl.startsWith("http://") && !rawUrl.startsWith("https://")) {
+                rawUrl = "http://$rawUrl"
+            }
+            return rawUrl
+        }
 
     val isValid: Boolean
-        get() = url.isNotBlank() && token.isNotBlank()
+        get() = normalizedUrl.isNotBlank() && token.isNotBlank()
 }

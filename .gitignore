@@ -1,10 +1,47 @@
+# Build artifacts
+build/
+app/build/
+.gradle/
+bin/
+gen/
+out/
+
+# IDE files (IntelliJ / Android Studio)
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.iws
+*.ipr
+*.ids
+/captures/
+.navigation/
+externalNativeBuild/
+.cxx/
+
+# IDE files (VS Code)
+.vscode/
+
+# Local configuration files
 local.properties
+.DS_Store
+Thumbs.db
+
+# Signing files
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+!debug.keystore
+
+# Google Services
+google-services.json
+
+# Temporary files
+*.swp
+*~
+*.tmp
+*.bak
+*.log
+
+# Caches
+.cache/
